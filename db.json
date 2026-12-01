@@ -1,0 +1,112 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "emailid": "user1@gmail.com",
+      "password": "12345",
+      "name": "User One"
+    },
+    {
+      "id": 2,
+      "emailid": "user2@gmail.com",
+      "password": "12345",
+      "name": "User Two"
+    }
+  ],
+
+  "questions": [
+    {
+      "id": 1,
+      "course": "MySQL",
+      "sprint": "sprint1",
+      "questions": [
+        {
+          "question": "_____ clause is used to filter records in SQL queries.",
+          "difficulty_level": 1
+        },
+        {
+          "question": "IN, BETWEEN are _______ operators in MySQL queries",
+          "difficulty_level": 1
+        },
+        {
+          "question": "AND, OR are _____ operators in MySQL queries",
+          "difficulty_level": 1
+        },
+        {
+          "question": "Create table is ___ type of query",
+          "difficulty_level": 1
+        },
+        {
+          "question": "'Select * from table', in this qurey * represents _____",
+          "difficulty_level": 1
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "course": "Java",
+      "sprint": "sprint1",
+      "questions": [
+        {
+          "question": "_____ is the extenstion of java source code file",
+          "difficulty_level": 1
+        },
+        {
+          "question": "____ package is by default imported in every java program",
+          "difficulty_level": 2
+        },
+        {
+          "question": "_____ class is common parent class for every class in Java",
+          "difficulty_level": 3
+        },
+        {
+          "question": "___ is the extension of compiled java files",
+          "difficulty_level": 1
+        },
+        {
+          "question": "____ command to be used in terminal to complete .java file",
+          "difficulty_level": 1
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "course": "Java Script",
+      "sprint": "sprint1",
+      "questions": [
+        {
+          "question": "_____ clause is used to filter records in SQL queries.",
+          "difficulty_level": 1
+        },
+        {
+          "question": "IN, BETWEEN are _______ operators in MySQL queries",
+          "difficulty_level": 1
+        },
+        {
+          "question": "AND, OR are _____ operators in MySQL queries",
+          "difficulty_level": 1
+        },
+        {
+          "question": "Create table is ___ type of query",
+          "difficulty_level": 1
+        },
+        {
+          "question": "'Select * from table', in this qurey * represents _____",
+          "difficulty_level": 1
+        }
+      ]
+    }
+  ],
+
+  "submissions": [
+    {
+      "id": 1,
+      "emailid": "user1@gmail.com",
+      "submission": [
+        { "question": "..", "answer": ".. " },
+        { "question": "..", "answer": ".. " },
+        { "question": "..", "answer": ".. " }
+      ]
+    }
+  ]
+}
