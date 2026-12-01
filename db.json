@@ -18,7 +18,7 @@
     {
       "id": 1,
       "course": "MySQL",
-      "sprint": "sprint1",
+      "sprint": "Sprint1",
       "questions": [
         {
           "question": "_____ clause is used to filter records in SQL queries.",
@@ -45,7 +45,7 @@
     {
       "id": 2,
       "course": "Java",
-      "sprint": "sprint1",
+      "sprint": "Sprint1",
       "questions": [
         {
           "question": "_____ is the extenstion of java source code file",
@@ -72,7 +72,7 @@
     {
       "id": 3,
       "course": "Java Script",
-      "sprint": "sprint1",
+      "sprint": "Sprint1",
       "questions": [
         {
           "question": "__ must be the extension for external java script file",
@@ -87,7 +87,7 @@
     {
       "id": 4,
       "course": "Spring",
-      "sprint": "sprint1",
+      "sprint": "Sprint1",
       "questions": [
         {
           "question": "The annotation used to mark a class as a Spring-managed bean in a generic way is @______",
@@ -102,7 +102,7 @@
     {
       "id": 5,
       "course": "Spring",
-      "sprint": "sprint2",
+      "sprint": "Sprint2",
       "questions": [
         {
           "question": "The interface ApplicationContext extends ________Factory",
@@ -110,6 +110,51 @@
         },
         {
           "question": "The default scope of a Spring bean is ________",
+          "difficulty_level": 1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "course": "REST",
+      "sprint": "Sprint1",
+      "questions": [
+        {
+          "question": "The annotation that combines @Controller and @ResponseBody is @________",
+          "difficulty_level": 2
+        },
+        {
+          "question": "To read a value from the URL path like /users/5, you use @________",
+          "difficulty_level": 1
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "course": "Springboot",
+      "sprint": "Sprint1",
+      "questions": [
+        {
+          "question": "The annotation that combines @Configuration, @EnableAutoConfiguration, and @ComponentScan is @__________",
+          "difficulty_level": 2
+        },
+        {
+          "question": "Spring Boot application settings are usually kept in application.________ or application.yml",
+          "difficulty_level": 1
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "course": "Python",
+      "sprint": "Sprint1",
+      "questions": [
+        {
+          "question": "Elements are stored in ____ order in ordered collection",
+          "difficulty_level": 1
+        },
+        {
+          "question": "___ keyword is used to define a function in python",
           "difficulty_level": 1
         }
       ]
