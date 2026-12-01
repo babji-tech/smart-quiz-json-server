@@ -75,23 +75,41 @@
       "sprint": "sprint1",
       "questions": [
         {
-          "question": "_____ clause is used to filter records in SQL queries.",
+          "question": "__ must be the extension for external java script file",
           "difficulty_level": 1
         },
         {
-          "question": "IN, BETWEEN are _______ operators in MySQL queries",
+          "question": "Code must be kept in ____ element for inline javascript",
           "difficulty_level": 1
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "course": "Spring",
+      "sprint": "sprint1",
+      "questions": [
+        {
+          "question": "The annotation used to mark a class as a Spring-managed bean in a generic way is @______",
+          "difficulty_level": 2
         },
         {
-          "question": "AND, OR are _____ operators in MySQL queries",
+          "question": "The annotation used to inject a dependency automatically is @________",
           "difficulty_level": 1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "course": "Spring",
+      "sprint": "sprint2",
+      "questions": [
+        {
+          "question": "The interface ApplicationContext extends ________Factory",
+          "difficulty_level": 2
         },
         {
-          "question": "Create table is ___ type of query",
-          "difficulty_level": 1
-        },
-        {
-          "question": "'Select * from table', in this qurey * represents _____",
+          "question": "The default scope of a Spring bean is ________",
           "difficulty_level": 1
         }
       ]
